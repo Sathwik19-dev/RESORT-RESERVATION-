@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity Resorts | Luxury Travels India</title>
+    <!-- Standard Fonts -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Serenity<span>India</span>.</a>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#resorts" class="nav-link">Destinations</a>
+                <a href="#booking" class="nav-link">Booking</a>
+                <a href="login.html" class="nav-link btn-secondary">Login</a>
+            </nav>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <h1>Experience Royal India</h1>
+            <p>From the palaces of Rajasthan to the backwaters of Kerala, discover the true essence of luxury.</p>
+            <a href="#booking" class="btn btn-primary">Book Your Stay</a>
+        </div>
+    </section>
+
+    <!-- Featured Resorts Section -->
+    <section id="resorts" class="section video-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Indian Destinations</h2>
+                <p>Explore our top-rated properties across the country.</p>
+            </div>
+
+            <div class="resort-grid">
+                <!-- Card 1 -->
+                <article class="resort-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Goa Beach Resort">
+                        <span class="badge">Trending</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Goa Beach Paradise</h3>
+                        <p class="location">Candolim, Goa</p>
+                        <div class="card-footer">
+                            <span class="price">₹12,500 <span class="per-night">/ night</span></span>
+                            <button class="btn-outline">View Details</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="resort-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Rajasthan Palace">
+                    </div>
+                    <div class="card-content">
+                        <h3>Royal Heritage Palace</h3>
+                        <p class="location">Udaipur, Rajasthan</p>
+                        <div class="card-footer">
+                            <span class="price">₹25,000 <span class="per-night">/ night</span></span>
+                            <button class="btn-outline">View Details</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="resort-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Kerala Backwaters">
+                        <span class="badge">Popular</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Kerala Backwaters Retreat</h3>
+                        <p class="location">Alleppey, Kerala</p>
+                        <div class="card-footer">
+                            <span class="price">₹15,000 <span class="per-night">/ night</span></span>
+                            <button class="btn-outline">View Details</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="section booking-section">
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <h2>Plan Your Indian Getaway</h2>
+                    <p>Ready to explore? Fill out the form to reserve your spot at our exclusive properties.</p>
+                </div>
+                <form class="booking-form">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Amit Sharma" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="amit.sharma@example.com" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkin">Check-in Date</label>
+                            <input type="date" id="checkin" name="checkin" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout">Check-out Date</label>
+                            <input type="date" id="checkout" name="checkout" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="room-type">Room Type</label>
+                            <select id="room-type" name="room-type">
+                                <option value="standard">Standard Room</option>
+                                <option value="deluxe">Luxury Suite</option>
+                                <option value="villa">Private Villa</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Guests</label>
+                            <input type="number" id="guests" name="guests" min="1" max="10" value="2">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Confirm Booking</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>Serenity India.</h3>
+                <p>Experience the warmth of Indian hospitality at its finest.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>Email: namaste@serenityindia.com</p>
+                <p>Phone: +91 98765 43210</p>
+                <p>Address: 123, MG Road, Bangalore</p>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Serenity Resorts India. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

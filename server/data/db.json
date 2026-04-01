@@ -1,0 +1,203 @@
+{
+  "users": [
+    {
+      "id": 1774980500094,
+      "name": "Amar Chinnam",
+      "email": "amarchinnam.06@gmail.com",
+      "password": "Amar@0612",
+      "role": "user"
+    },
+    {
+      "id": 999,
+      "name": "System Admin",
+      "email": "system.admin@gmail.com",
+      "password": "admin",
+      "role": "admin"
+    },
+    {
+      "id": 1774981968166,
+      "name": "Sathwik",
+      "email": "ccsathwik06sree@gmail.com",
+      "password": "Sathwik",
+      "role": "user"
+    },
+    {
+      "id": 1774984071369,
+      "name": "Admin Amar",
+      "email": "amar.admin@gmail.com",
+      "password": "AmarSai",
+      "role": "admin"
+    },
+    {
+      "id": 1001,
+      "name": "Test Guest",
+      "email": "guest@serenity.com",
+      "password": "password",
+      "role": "guest"
+    },
+    {
+      "id": 1002,
+      "name": "Test Worker",
+      "email": "worker@serenity.com",
+      "password": "password",
+      "role": "worker"
+    },
+    {
+      "id": 1003,
+      "name": "Test Manager",
+      "email": "manager@serenity.com",
+      "password": "password",
+      "role": "manager"
+    },
+    {
+      "id": 1004,
+      "name": "Test Owner",
+      "email": "owner@serenity.com",
+      "password": "password",
+      "role": "owner"
+    },
+    {
+      "id": 1775029123862,
+      "name": "Sathwik",
+      "email": "sathwik.manager@gmail.com",
+      "password": "SerenityManager",
+      "role": "manager"
+    },
+    {
+      "id": 1775029369549,
+      "name": "Goa Beach Resort Owner",
+      "email": "goabeach.owner@gmail.com",
+      "password": "BeachResort",
+      "role": "owner"
+    }
+  ],
+  "resorts": [
+    {
+      "id": 1,
+      "title": "Goa Beach Paradise",
+      "location": "Candolim, Goa",
+      "price": 12500,
+      "image": "/images/resort1.jpg",
+      "badge": "Trending",
+      "description": "Experience luxury steps away from the beautiful Candolim beach.",
+      "availableRooms": 15
+    },
+    {
+      "id": 2,
+      "title": "Royal Heritage Palace",
+      "location": "Udaipur, Rajasthan",
+      "price": 25000,
+      "image": "/images/resort2.jpg",
+      "badge": "",
+      "description": "Live like royals in this authentic 18th-century heritage palace.",
+      "availableRooms": 15
+    },
+    {
+      "id": 3,
+      "title": "Kerala Backwaters Retreat",
+      "location": "Alleppey, Kerala",
+      "price": 15000,
+      "image": "/images/resort3.jpg",
+      "badge": "Popular",
+      "description": "Relax and rejuvenate in the serene backwaters of God's own country.",
+      "availableRooms": 15
+    },
+    {
+      "id": 4,
+      "title": "Himalayan View Resort",
+      "location": "Manali, Himachal Pradesh",
+      "price": 18000,
+      "image": "/images/resort4.jpg",
+      "badge": "New",
+      "description": "Breathtaking views of snow-capped mountains and pristine valleys.",
+      "availableRooms": 15
+    },
+    {
+      "id": 5,
+      "title": "Taj View Haven",
+      "location": "Agra, Uttar Pradesh",
+      "price": 22000,
+      "image": "/images/resort5.jpg",
+      "badge": "Iconic",
+      "description": "Wake up to the awe-inspiring view of the monumental Taj Mahal.",
+      "availableRooms": 15
+    },
+    {
+      "id": 6,
+      "title": "Andaman Isle Resort",
+      "location": "Havelock Island, Andaman",
+      "price": 19500,
+      "image": "/images/resort6.jpg",
+      "badge": "",
+      "description": "Untouched beaches, crystal clear waters, and private snorkeling.",
+      "availableRooms": 15
+    },
+    {
+      "id": 7,
+      "title": "Desert Oasis Camp",
+      "location": "Jaisalmer, Rajasthan",
+      "price": 14000,
+      "image": "/images/resort7.jpg",
+      "badge": "Unique",
+      "description": "Luxury tented camps under the starry skies of the Thar desert.",
+      "availableRooms": 15
+    },
+    {
+      "id": 8,
+      "title": "Coffee Estate Lodge",
+      "location": "Coorg, Karnataka",
+      "price": 11000,
+      "image": "/images/resort8.jpg",
+      "badge": "",
+      "description": "Surrounded by lush green coffee plantations and misty mornings.",
+      "availableRooms": 15
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1774981475562,
+      "userId": 1774980500094,
+      "resortId": 1,
+      "checkIn": "2026-04-01",
+      "checkOut": "2026-04-09",
+      "roomType": "standard",
+      "guests": 2,
+      "status": "Confirmed",
+      "createdAt": "2026-03-31T18:24:35.562Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "type": "Housekeeping",
+      "description": "Clean up room 302",
+      "status": "Pending",
+      "createdAt": "2026-04-01T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "type": "Room Service",
+      "description": "Deliver breakfast to room 105",
+      "status": "Completed",
+      "createdAt": "2026-04-01T08:30:00.000Z"
+    },
+    {
+      "id": 1775021581637,
+      "type": "Housekeeping",
+      "description": "Clean the room",
+      "status": "Pending",
+      "assignedTo": "worker",
+      "createdAt": "2026-04-01T05:33:01.637Z"
+    }
+  ],
+  "eventBookings": [
+    {
+      "id": 1775030498375,
+      "userId": 1775029369549,
+      "eventName": "Morning Yoga & Meditation",
+      "timing": "07:00 AM - 08:30 AM",
+      "status": "Confirmed",
+      "createdAt": "2026-04-01T08:01:38.375Z"
+    }
+  ]
+}
